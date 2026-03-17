@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "notes": "AI-isms 检测词库（AIGC/教程/副业向），用于二次审计与口语化替换。",
+  "categories": [
+    {
+      "name": "空泛高频词",
+      "terms": [
+        {"term": "显著提升", "suggest": "确实快了不少/做起来顺了"},
+        {"term": "高效赋能", "suggest": "帮我省了时间/更省事"},
+        {"term": "价值输出", "suggest": "有点用/能解决问题"},
+        {"term": "闭环", "suggest": "流程串起来/一步到位"},
+        {"term": "生态", "suggest": "一套工具/组合"},
+        {"term": "沉淀", "suggest": "总结下来/经验记下来"},
+        {"term": "方法论", "suggest": "做法/步骤"},
+        {"term": "底层逻辑", "suggest": "核心原因/关键点"}
+      ]
+    },
+    {
+      "name": "模板句式",
+      "terms": [
+        {"term": "总之", "suggest": "简单说/一句话"},
+        {"term": "因此", "suggest": "所以/结果就是"},
+        {"term": "此外", "suggest": "还有/顺便说"},
+        {"term": "值得注意的是", "suggest": "有个小坑"},
+        {"term": "从…角度来看", "suggest": "换个说法/站在…看"}
+      ]
+    },
+    {
+      "name": "学术化语气",
+      "terms": [
+        {"term": "具体而言", "suggest": "举个例子/比如"},
+        {"term": "进而", "suggest": "然后/接着"},
+        {"term": "进一步", "suggest": "再往下/再说一个"},
+        {"term": "有助于", "suggest": "能帮到/会更容易"},
+        {"term": "优化", "suggest": "改一改/调整"},
+        {"term": "提升", "suggest": "变好/更顺"}
+      ]
+    }
+  ]
+}

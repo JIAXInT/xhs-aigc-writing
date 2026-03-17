@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "notes": "基础敏感词库（AIGC/教程/副业方向）。用于合规检查与替换建议。",
+  "categories": [
+    {
+      "name": "绝对化/极限词",
+      "severity": "high",
+      "terms": [
+        {"term": "最", "suggest": "更/较/比较"},
+        {"term": "最佳", "suggest": "更适合/更推荐"},
+        {"term": "唯一", "suggest": "少数/其中之一"},
+        {"term": "顶级", "suggest": "高水平/较强"},
+        {"term": "全网第一", "suggest": "比较靠前/表现不错"},
+        {"term": "国家级", "suggest": "高标准/权威"},
+        {"term": "世界级", "suggest": "高标准/专业"},
+        {"term": "100%", "suggest": "大多数/更可能"},
+        {"term": "永久", "suggest": "较长时间/持续"},
+        {"term": "无敌", "suggest": "更稳/更强"},
+        {"term": "终极", "suggest": "进阶/高级"}
+      ]
+    },
+    {
+      "name": "承诺/保证",
+      "severity": "high",
+      "terms": [
+        {"term": "必过", "suggest": "更有机会/提升概率"},
+        {"term": "包过", "suggest": "提升通过率"},
+        {"term": "保分", "suggest": "帮助提分"},
+        {"term": "包就业", "suggest": "提供参考/助力"},
+        {"term": "稳赚", "suggest": "有机会/可能"},
+        {"term": "保本", "suggest": "注意风险"},
+        {"term": "保收益", "suggest": "有风险/不保证"},
+        {"term": "立刻见效", "suggest": "可能更快/短期可见"},
+        {"term": "根治", "suggest": "改善/缓解"},
+        {"term": "治愈", "suggest": "改善/缓解"}
+      ]
+    },
+    {
+      "name": "副业夸大/暴富",
+      "severity": "high",
+      "terms": [
+        {"term": "躺赚", "suggest": "有机会/需要投入"},
+        {"term": "日入", "suggest": "收益区间/分阶段"},
+        {"term": "一夜暴富", "suggest": "非现实/有风险"},
+        {"term": "轻松月入", "suggest": "收益取决于投入"},
+        {"term": "0成本", "suggest": "低成本/少量投入"},
+        {"term": "零门槛", "suggest": "门槛较低"},
+        {"term": "全自动赚钱", "suggest": "需要维护/不完全自动"},
+        {"term": "无需经验", "suggest": "新手友好/可上手"}
+      ]
+    },
+    {
+      "name": "诱导/强刺激营销",
+      "severity": "medium",
+      "terms": [
+        {"term": "最后一天", "suggest": "限期/活动期"},
+        {"term": "仅此一次", "suggest": "活动期内"},
+        {"term": "秒杀", "suggest": "限量/活动价"},
+        {"term": "全网最低", "suggest": "活动价/优惠"},
+        {"term": "错过就没", "suggest": "活动期内"}
+      ]
+    },
+    {
+      "name": "平台引流/外链",
+      "severity": "high",
+      "terms": [
+        {"term": "加微信", "suggest": "评论区交流"},
+        {"term": "私信领取", "suggest": "留言/评论"},
+        {"term": "加群", "suggest": "评论区沟通"},
+        {"term": "二维码", "suggest": "私信了解"},
+        {"term": "外链", "suggest": "站内说明"}
+      ]
+    },
+    {
+      "name": "金融投资风险词",
+      "severity": "high",
+      "terms": [
+        {"term": "内部消息", "suggest": "公开信息"},
+        {"term": "荐股", "suggest": "不构成投资建议"},
+        {"term": "稳赚不赔", "suggest": "有风险"}
+      ]
+    }
+  ]
+}
